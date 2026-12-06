@@ -8,8 +8,8 @@ export const SITE_CONFIG = {
     telegramHandle: '@howkejaa',
     telegramUrl: 'https://t.me/howkejaa',
     whatsappChannelName: 'Saluran Resmi APKDECK',
-    whatsappChannelUrl: 'https://whatsapp.com/channel/ISI_LINK_SALURAN_WA_KAMU',
-    whatsappNumberDisplay: '+62 8xx-xxxx-xxxx',
-    whatsappDirectUrl: 'https://wa.me/628XXXXXXXXXX',
+    whatsappChannelUrl: 'https://whatsapp.com/channel/0029Vb9hbiJ6GcGAk5W0ii06',
+    whatsappNumberDisplay: '088906113609',
+    whatsappDirectUrl: 'https://wa.me/6288906113609',
   },
 } as const;
